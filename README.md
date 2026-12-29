@@ -26,6 +26,9 @@
 | **网页版（Web 前台）** | Vue 3.5、Vite 6、Vue Router 4、Pinia、Axios、@vueuse/core、JavaScript（ES Modules）、CSS3 手势与动画 | 组件化 SPA，移动优先响应式布局，深色主题；按视频流、社区、资源、福利、用户中心等模块拆分页面与组件 |
 | **网页版接口层** | Node.js（原生 ESM）、http / https / crypto | 同域 BFF 接口层，浏览器统一请求同域 `/api/`，由 Node 转发后端接口，隔离后端地址与密钥 |
 | **后端服务** | PHP 8.4、ThinkPHP 8、MySQL 5.7、Redis、Nginx、Workerman / GatewayWorker | 前后端分离 API 架构；负责用户、内容、互动、会员、订单、运营配置等业务；支持 Redis 缓存、异步队列任务与实时长连接 |
+| **对象存储** | S3 兼容协议（AWS SDK for PHP），支持 Cloudflare R2 / AWS S3 / MinIO 等 | 本地存储 + 对象存储双模式，图片、视频、封面统一存储 |
+| **媒体处理** | FFmpeg（视频转码、视频压缩、封面抽帧、音频压缩）、Intervention Image（图片压缩、裁剪、缩略图） | 上传后自动转码、压缩与封面处理 |
+| **异步任务队列** | 独立 Worker 队列（上传入库 Worker、视频转码 Worker） | 上传、转码等耗时任务后台异步执行，不阻塞接口 |
 | **Android App** | Kotlin 原生、AndroidX、ViewPager2、RecyclerView、Media3 / ExoPlayer、Retrofit / OkHttp、Glide、CameraX、Kotlin Coroutines | 原生 Android 应用，minSdk 24 / targetSdk 36；支持竖屏视频流播放、手势切换、评论互动、图片加载与拍摄上传 |
 | **部署架构** | Nginx、Node.js、HTTPS、CDN | Nginx 托管前端静态资源并代理同域接口，Node 接口层转发到后端 API，支持 CDN 加速 |
 
@@ -42,7 +45,7 @@
 - 基于 PHP 8.4 + ThinkPHP 8 的前后端分离 API 服务。
 - 使用 MySQL 存储业务数据，Redis 提供缓存与队列能力。
 - 通过 Workerman / GatewayWorker 提供实时长连接能力，支持消息、在线状态等场景。
-- 支持对象存储扩展、异步任务处理和统一运营配置管理。
+- 支持 S3 兼容对象存储、异步队列 Worker、媒体转码压缩和统一运营配置管理。
 
 ### Android App
 
