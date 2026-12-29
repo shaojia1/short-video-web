@@ -117,6 +117,7 @@
 ├── server/                 # Node 同域接口层示例
 │   ├── index.mjs
 │   └── .env.example
+├── assets/                 # README 静态图片资源
 ├── index.html
 ├── package.json
 ├── vite.config.js
@@ -155,3 +156,9 @@ node server/index.mjs
 ## License
 
 [MIT](./LICENSE) © 2026 shaojia1
+
+## 官方交流群
+
+扫码加入官方 QQ 交流群（群号：**1137907123**）
+
+<img src="./assets/qq-group.webp" alt="短视频系统官方交流群二维码" width="360" />
