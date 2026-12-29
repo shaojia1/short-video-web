@@ -2,6 +2,17 @@
 
 **在线预览：** <https://preview.yncnv.xyz>
 
+<table>
+  <tr>
+    <td align="center"><img src="./assets/preview-1.webp" width="200" alt="预览图 1" /></td>
+    <td align="center"><img src="./assets/preview-2.webp" width="200" alt="预览图 2" /></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="./assets/preview-3.webp" width="200" alt="预览图 3" /></td>
+    <td align="center"><img src="./assets/preview-4.webp" width="200" alt="预览图 4" /></td>
+  </tr>
+</table>
+
 ## 项目简介
 
 短视频系统是一套面向移动端的短视频社区 Web 前台，基于 Vue 3 + Vite 构建，使用深色主题与移动优先的响应式布局。
