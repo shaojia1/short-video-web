@@ -4,12 +4,12 @@
 
 <table>
   <tr>
-    <td align="center"><img src="./assets/preview-1.webp" width="150" alt="预览图 1" /></td>
-    <td align="center"><img src="./assets/preview-2.webp" width="150" alt="预览图 2" /></td>
+    <td align="center"><img src="./assets/preview-1.webp" width="100" alt="预览图 1" /></td>
+    <td align="center"><img src="./assets/preview-2.webp" width="100" alt="预览图 2" /></td>
   </tr>
   <tr>
-    <td align="center"><img src="./assets/preview-3.webp" width="150" alt="预览图 3" /></td>
-    <td align="center"><img src="./assets/preview-4.webp" width="150" alt="预览图 4" /></td>
+    <td align="center"><img src="./assets/preview-3.webp" width="100" alt="预览图 3" /></td>
+    <td align="center"><img src="./assets/preview-4.webp" width="100" alt="预览图 4" /></td>
   </tr>
 </table>
 
