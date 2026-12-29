@@ -13,6 +13,9 @@
   </tr>
 </table>
 
+<p align="center"><b>系统架构</b></p>
+<p align="center"><img src="./assets/architecture.png" alt="系统架构" width="900" /></p>
+
 ## 项目简介
 
 短视频系统是一套面向移动端的短视频社区 Web 前台，基于 Vue 3 + Vite 构建，使用深色主题与移动优先的响应式布局。
