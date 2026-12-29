@@ -1,0 +1,207 @@
+:root {
+  --bg: #151724;
+  --panel: #151823;
+  --panel-2: #1c2030;
+  --line: rgba(255, 255, 255, 0.08);
+  --text: #f2f3f7;
+  --sub: #969ab0;
+  --accent: #25f4ee;
+  --accent-2: #fe2c55;
+  --radius: 16px;
+  --footer-height: 51px;
+}
+
+* { box-sizing: border-box; }
+html, body, #app { height: 100%; }
+body {
+  margin: 0;
+  background: #151724;
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+}
+a { color: inherit; text-decoration: none; }
+button, input { font: inherit; }
+button { -webkit-tap-highlight-color: transparent; }
+
+.app-frame {
+  position: relative;
+  width: 100%;
+  max-width: 500px;
+  height: 100dvh;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: #151724;
+}
+body:has(.auth-page) { background: #F4F6FB; }
+@media (min-width: 501px) {
+  body { background: #151724; }
+  body:has(.auth-page) { background: #F4F6FB; }
+  .app-frame { box-shadow: none; }
+  .app-frame:has(.auth-page) { background: #F4F6FB; }
+}
+
+/* 社区页宽屏放开外框，瀑布流按 3 列展示 */
+@media (min-width: 768px) {
+  .app-frame.community-wide { max-width: 1120px; background: #131520; }
+}
+
+.topbar {
+  flex-shrink: 0;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 12px 16px;
+  background: #151724;
+  border-bottom: 1px solid var(--line);
+  z-index: 10;
+}
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 18px; cursor: pointer; }
+.brand .logo { width: 30px; height: 30px; border-radius: 8px; object-fit: cover; }
+.top-actions { display: flex; align-items: center; gap: 10px; }
+.user-chip { color: var(--sub); font-size: 13px; max-width: 120px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+.app-main { flex: 1; min-height: 0; overflow-y: auto; width: 100%; padding: 18px 16px calc(88px + env(safe-area-inset-bottom, 0px)); }
+.app-main.home-main { padding: 0; overflow: hidden; display: flex; }
+.app-main.fill-main { padding: 0; overflow: hidden; display: flex; }
+
+/* 底部五格导航：抖音风实底通栏（2026-12-27 改版；旧玻璃浮岛已存档到 备份\底部Tab_抖音风改版前_20261227） */
+.footer {
+  flex-shrink: 0;
+  padding: 0;
+  margin-top: calc(-1 * var(--footer-height) - env(safe-area-inset-bottom, 0px));
+  background: transparent;
+  z-index: 40;
+  pointer-events: none;
+}
+.footer > * { pointer-events: auto; }
+
+/* 推荐 / 关注 / 短视频：底栏像原先固定 Tab 一样在流内占位，内容截止在底栏上沿 */
+.app-frame.footer-docked .footer { margin-top: 0; }
+.app-frame.footer-docked .app-main.home-main .video-slide .desc { bottom: 10px; }
+.app-frame.footer-docked .app-main.home-main .video-slide .rail { bottom: 10px; }
+.app-frame.footer-docked .app-main.home-main .video-slide .progress { bottom: -1px; }
+
+/* 底栏压住内容时，首页视频的下方控件整体上移，避免被底栏盖住 */
+.app-main.home-main .video-slide .desc { bottom: calc(66px + env(safe-area-inset-bottom, 0px)); }
+.app-main.home-main .video-slide .rail { bottom: calc(68px + env(safe-area-inset-bottom, 0px)); }
+.app-main.home-main .video-slide .progress { bottom: calc(51px + env(safe-area-inset-bottom, 0px)); }
+
+/* 首页竖屏 feed 双指放大：会话期间隐藏互动栏/简介/中心暂停，实际放大后藏顶栏与底栏
+   只做 visibility/opacity 隐藏，保留全部占位，画面区尺寸不重排 */
+.app-frame.feed-zooming .app-main.home-main .video-slide .desc,
+.app-frame.feed-zooming .app-main.home-main .video-slide .rail,
+.app-frame.feed-zooming .app-main.home-main .video-slide .pause-icon {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+.app-frame.feed-zoom-preview .footer .footer-bar {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+.app-frame.feed-zoom-preview .home .home-top {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.btn-primary {
+  border: 0; border-radius: 999px; padding: 10px 22px;
+  background: linear-gradient(135deg, #25f4ee, #2f8cff);
+  color: #061018; font-weight: 700; cursor: pointer;
+}
+.btn-primary.sm { padding: 7px 16px; font-size: 13px; }
+.btn-primary:disabled { opacity: .55; cursor: not-allowed; }
+.btn-ghost {
+  border: 1px solid var(--line); border-radius: 999px; padding: 7px 16px;
+  background: transparent; color: var(--text); cursor: pointer; font-size: 13px;
+}
+
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; }
+.muted { color: var(--sub); font-size: 13px; }
+.error { color: #ff6b8a; font-size: 13px; margin-top: 8px; }
+
+.auth-page { min-height: calc(100dvh - 64px); display: flex; align-items: center; justify-content: center; }
+.auth-card { width: 100%; max-width: 400px; }
+.auth-card h1 { margin: 0 0 4px; font-size: 24px; letter-spacing: 1px; }
+.auth-card .sub { color: var(--sub); font-size: 13px; margin-bottom: 22px; }
+.field { margin-bottom: 14px; }
+.field label { display: block; font-size: 12px; color: var(--sub); margin-bottom: 6px; }
+.field input {
+  width: 100%; padding: 12px 14px; border-radius: 12px;
+  border: 1px solid var(--line); background: var(--panel-2); color: var(--text); outline: none;
+}
+.field input:focus { border-color: rgba(37, 244, 238, .6); }
+.auth-foot { margin-top: 16px; font-size: 13px; color: var(--sub); text-align: center; }
+.auth-foot a { color: var(--accent); }
+
+.profile-head { display: flex; align-items: center; gap: 16px; }
+.avatar { width: 64px; height: 64px; border-radius: 50%; background: var(--panel-2); object-fit: cover; border: 1px solid var(--line); }
+.rows { margin-top: 18px; display: grid; gap: 10px; }
+.row { display: flex; align-items: center; justify-content: space-between; padding: 14px 16px; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; }
+.placeholder-page { min-height: 70%; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 8px; }
+.placeholder-page h2 { margin: 0; font-size: 20px; }
+
+/* ===== 统一页面骨架屏：平铺占位块 + 白光从左往右循环扫过 + 交叉淡入 ===== */
+.sv-sk-panel {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  overflow: hidden;
+  pointer-events: none;
+  background: #171B24;
+}
+.sv-sk-panel::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  pointer-events: none;
+  background: linear-gradient(102deg, transparent 36%, rgba(255, 255, 255, .055) 45%, rgba(255, 255, 255, .14) 50%, rgba(255, 255, 255, .055) 55%, transparent 64%);
+  transform: translateX(-100%);
+  animation: svSkSweep 1.8s cubic-bezier(.4, 0, .2, 1) infinite;
+}
+@keyframes svSkSweep {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+.sv-sk-box {
+  display: block;
+  background: #202530;
+  border-radius: 6px;
+}
+.sv-cross-enter-active { transition: opacity .34s ease; }
+.sv-cross-leave-active { transition: opacity .3s ease; }
+.sv-cross-enter-from,
+.sv-cross-leave-to { opacity: 0; }
+.sv-fade-enter-active { transition: opacity .34s ease; }
+.sv-fade-leave-active { transition: opacity .3s ease; }
+.sv-fade-enter-from,
+.sv-fade-leave-to { opacity: 0; }
+@media (prefers-reduced-motion: reduce) {
+  .sv-sk-panel::after { animation: none; opacity: 0; }
+  .sv-cross-enter-active, .sv-cross-leave-active,
+  .sv-fade-enter-active, .sv-fade-leave-active { transition-duration: .01s; }
+}
+
+/* 列表入场：交错延迟 + 微弱弹性上滑（Spring Cascade）
+   用法：给列表子项加 class="cascade-item"，并绑定 :style="{ '--cascade-i': Math.min(idx % 20, 11) }" */
+@keyframes cascadeSpringUp {
+  0% { opacity: 0; transform: translate3d(0, 16px, 0) scale(.982); }
+  62% { opacity: 1; transform: translate3d(0, -2px, 0) scale(1.004); }
+  82% { opacity: 1; transform: translate3d(0, 1px, 0) scale(.999); }
+  100% { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+}
+.cascade-item {
+  animation: cascadeSpringUp 560ms cubic-bezier(.22, 1.12, .36, 1) backwards;
+  animation-delay: calc(var(--cascade-i, 0) * 34ms);
+  will-change: transform, opacity;
+}
+@media (prefers-reduced-motion: reduce) {
+  .cascade-item { animation: none !important; will-change: auto; }
+}

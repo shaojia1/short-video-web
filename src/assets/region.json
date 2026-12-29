@@ -1,0 +1,1612 @@
+{
+  "version": "2026-12-09",
+  "cn": [
+    {
+      "code": "110000",
+      "name": "北京市",
+      "cities": [
+        {"code": "110100", "name": "北京市"}
+      ]
+    },
+    {
+      "code": "120000",
+      "name": "天津市",
+      "cities": [
+        {"code": "120100", "name": "天津市"}
+      ]
+    },
+    {
+      "code": "130000",
+      "name": "河北省",
+      "cities": [
+        {"code": "130100", "name": "石家庄市"},
+        {"code": "130200", "name": "唐山市"},
+        {"code": "130300", "name": "秦皇岛市"},
+        {"code": "130400", "name": "邯郸市"},
+        {"code": "130500", "name": "邢台市"},
+        {"code": "130600", "name": "保定市"},
+        {"code": "130700", "name": "张家口市"},
+        {"code": "130800", "name": "承德市"},
+        {"code": "130900", "name": "沧州市"},
+        {"code": "131000", "name": "廊坊市"},
+        {"code": "131100", "name": "衡水市"}
+      ]
+    },
+    {
+      "code": "140000",
+      "name": "山西省",
+      "cities": [
+        {"code": "140100", "name": "太原市"},
+        {"code": "140200", "name": "大同市"},
+        {"code": "140300", "name": "阳泉市"},
+        {"code": "140400", "name": "长治市"},
+        {"code": "140500", "name": "晋城市"},
+        {"code": "140600", "name": "朔州市"},
+        {"code": "140700", "name": "晋中市"},
+        {"code": "140800", "name": "运城市"},
+        {"code": "140900", "name": "忻州市"},
+        {"code": "141000", "name": "临汾市"},
+        {"code": "141100", "name": "吕梁市"}
+      ]
+    },
+    {
+      "code": "150000",
+      "name": "内蒙古自治区",
+      "cities": [
+        {"code": "150100", "name": "呼和浩特市"},
+        {"code": "150200", "name": "包头市"},
+        {"code": "150300", "name": "乌海市"},
+        {"code": "150400", "name": "赤峰市"},
+        {"code": "150500", "name": "通辽市"},
+        {"code": "150600", "name": "鄂尔多斯市"},
+        {"code": "150700", "name": "呼伦贝尔市"},
+        {"code": "150800", "name": "巴彦淖尔市"},
+        {"code": "150900", "name": "乌兰察布市"},
+        {"code": "152200", "name": "兴安盟"},
+        {"code": "152500", "name": "锡林郭勒盟"},
+        {"code": "152900", "name": "阿拉善盟"}
+      ]
+    },
+    {
+      "code": "210000",
+      "name": "辽宁省",
+      "cities": [
+        {"code": "210100", "name": "沈阳市"},
+        {"code": "210200", "name": "大连市"},
+        {"code": "210300", "name": "鞍山市"},
+        {"code": "210400", "name": "抚顺市"},
+        {"code": "210500", "name": "本溪市"},
+        {"code": "210600", "name": "丹东市"},
+        {"code": "210700", "name": "锦州市"},
+        {"code": "210800", "name": "营口市"},
+        {"code": "210900", "name": "阜新市"},
+        {"code": "211000", "name": "辽阳市"},
+        {"code": "211100", "name": "盘锦市"},
+        {"code": "211200", "name": "铁岭市"},
+        {"code": "211300", "name": "朝阳市"},
+        {"code": "211400", "name": "葫芦岛市"}
+      ]
+    },
+    {
+      "code": "220000",
+      "name": "吉林省",
+      "cities": [
+        {"code": "220100", "name": "长春市"},
+        {"code": "220200", "name": "吉林市"},
+        {"code": "220300", "name": "四平市"},
+        {"code": "220400", "name": "辽源市"},
+        {"code": "220500", "name": "通化市"},
+        {"code": "220600", "name": "白山市"},
+        {"code": "220700", "name": "松原市"},
+        {"code": "220800", "name": "白城市"},
+        {"code": "222400", "name": "延边朝鲜族自治州"}
+      ]
+    },
+    {
+      "code": "230000",
+      "name": "黑龙江省",
+      "cities": [
+        {"code": "230100", "name": "哈尔滨市"},
+        {"code": "230200", "name": "齐齐哈尔市"},
+        {"code": "230300", "name": "鸡西市"},
+        {"code": "230400", "name": "鹤岗市"},
+        {"code": "230500", "name": "双鸭山市"},
+        {"code": "230600", "name": "大庆市"},
+        {"code": "230700", "name": "伊春市"},
+        {"code": "230800", "name": "佳木斯市"},
+        {"code": "230900", "name": "七台河市"},
+        {"code": "231000", "name": "牡丹江市"},
+        {"code": "231100", "name": "黑河市"},
+        {"code": "231200", "name": "绥化市"},
+        {"code": "232700", "name": "大兴安岭地区"}
+      ]
+    },
+    {
+      "code": "310000",
+      "name": "上海市",
+      "cities": [
+        {"code": "310100", "name": "上海市"}
+      ]
+    },
+    {
+      "code": "320000",
+      "name": "江苏省",
+      "cities": [
+        {"code": "320100", "name": "南京市"},
+        {"code": "320200", "name": "无锡市"},
+        {"code": "320300", "name": "徐州市"},
+        {"code": "320400", "name": "常州市"},
+        {"code": "320500", "name": "苏州市"},
+        {"code": "320600", "name": "南通市"},
+        {"code": "320700", "name": "连云港市"},
+        {"code": "320800", "name": "淮安市"},
+        {"code": "320900", "name": "盐城市"},
+        {"code": "321000", "name": "扬州市"},
+        {"code": "321100", "name": "镇江市"},
+        {"code": "321200", "name": "泰州市"},
+        {"code": "321300", "name": "宿迁市"}
+      ]
+    },
+    {
+      "code": "330000",
+      "name": "浙江省",
+      "cities": [
+        {"code": "330100", "name": "杭州市"},
+        {"code": "330200", "name": "宁波市"},
+        {"code": "330300", "name": "温州市"},
+        {"code": "330400", "name": "嘉兴市"},
+        {"code": "330500", "name": "湖州市"},
+        {"code": "330600", "name": "绍兴市"},
+        {"code": "330700", "name": "金华市"},
+        {"code": "330800", "name": "衢州市"},
+        {"code": "330900", "name": "舟山市"},
+        {"code": "331000", "name": "台州市"},
+        {"code": "331100", "name": "丽水市"}
+      ]
+    },
+    {
+      "code": "340000",
+      "name": "安徽省",
+      "cities": [
+        {"code": "340100", "name": "合肥市"},
+        {"code": "340200", "name": "芜湖市"},
+        {"code": "340300", "name": "蚌埠市"},
+        {"code": "340400", "name": "淮南市"},
+        {"code": "340500", "name": "马鞍山市"},
+        {"code": "340600", "name": "淮北市"},
+        {"code": "340700", "name": "铜陵市"},
+        {"code": "340800", "name": "安庆市"},
+        {"code": "341000", "name": "黄山市"},
+        {"code": "341100", "name": "滁州市"},
+        {"code": "341200", "name": "阜阳市"},
+        {"code": "341300", "name": "宿州市"},
+        {"code": "341500", "name": "六安市"},
+        {"code": "341600", "name": "亳州市"},
+        {"code": "341700", "name": "池州市"},
+        {"code": "341800", "name": "宣城市"}
+      ]
+    },
+    {
+      "code": "350000",
+      "name": "福建省",
+      "cities": [
+        {"code": "350100", "name": "福州市"},
+        {"code": "350200", "name": "厦门市"},
+        {"code": "350300", "name": "莆田市"},
+        {"code": "350400", "name": "三明市"},
+        {"code": "350500", "name": "泉州市"},
+        {"code": "350600", "name": "漳州市"},
+        {"code": "350700", "name": "南平市"},
+        {"code": "350800", "name": "龙岩市"},
+        {"code": "350900", "name": "宁德市"}
+      ]
+    },
+    {
+      "code": "360000",
+      "name": "江西省",
+      "cities": [
+        {"code": "360100", "name": "南昌市"},
+        {"code": "360200", "name": "景德镇市"},
+        {"code": "360300", "name": "萍乡市"},
+        {"code": "360400", "name": "九江市"},
+        {"code": "360500", "name": "新余市"},
+        {"code": "360600", "name": "鹰潭市"},
+        {"code": "360700", "name": "赣州市"},
+        {"code": "360800", "name": "吉安市"},
+        {"code": "360900", "name": "宜春市"},
+        {"code": "361000", "name": "抚州市"},
+        {"code": "361100", "name": "上饶市"}
+      ]
+    },
+    {
+      "code": "370000",
+      "name": "山东省",
+      "cities": [
+        {"code": "370100", "name": "济南市"},
+        {"code": "370200", "name": "青岛市"},
+        {"code": "370300", "name": "淄博市"},
+        {"code": "370400", "name": "枣庄市"},
+        {"code": "370500", "name": "东营市"},
+        {"code": "370600", "name": "烟台市"},
+        {"code": "370700", "name": "潍坊市"},
+        {"code": "370800", "name": "济宁市"},
+        {"code": "370900", "name": "泰安市"},
+        {"code": "371000", "name": "威海市"},
+        {"code": "371100", "name": "日照市"},
+        {"code": "371300", "name": "临沂市"},
+        {"code": "371400", "name": "德州市"},
+        {"code": "371500", "name": "聊城市"},
+        {"code": "371600", "name": "滨州市"},
+        {"code": "371700", "name": "菏泽市"}
+      ]
+    },
+    {
+      "code": "410000",
+      "name": "河南省",
+      "cities": [
+        {"code": "410100", "name": "郑州市"},
+        {"code": "410200", "name": "开封市"},
+        {"code": "410300", "name": "洛阳市"},
+        {"code": "410400", "name": "平顶山市"},
+        {"code": "410500", "name": "安阳市"},
+        {"code": "410600", "name": "鹤壁市"},
+        {"code": "410700", "name": "新乡市"},
+        {"code": "410800", "name": "焦作市"},
+        {"code": "410900", "name": "濮阳市"},
+        {"code": "411000", "name": "许昌市"},
+        {"code": "411100", "name": "漯河市"},
+        {"code": "411200", "name": "三门峡市"},
+        {"code": "411300", "name": "南阳市"},
+        {"code": "411400", "name": "商丘市"},
+        {"code": "411500", "name": "信阳市"},
+        {"code": "411600", "name": "周口市"},
+        {"code": "411700", "name": "驻马店市"}
+      ]
+    },
+    {
+      "code": "420000",
+      "name": "湖北省",
+      "cities": [
+        {"code": "420100", "name": "武汉市"},
+        {"code": "420200", "name": "黄石市"},
+        {"code": "420300", "name": "十堰市"},
+        {"code": "420500", "name": "宜昌市"},
+        {"code": "420600", "name": "襄阳市"},
+        {"code": "420700", "name": "鄂州市"},
+        {"code": "420800", "name": "荆门市"},
+        {"code": "420900", "name": "孝感市"},
+        {"code": "421000", "name": "荆州市"},
+        {"code": "421100", "name": "黄冈市"},
+        {"code": "421200", "name": "咸宁市"},
+        {"code": "421300", "name": "随州市"},
+        {"code": "422800", "name": "恩施土家族苗族自治州"}
+      ]
+    },
+    {
+      "code": "430000",
+      "name": "湖南省",
+      "cities": [
+        {"code": "430100", "name": "长沙市"},
+        {"code": "430200", "name": "株洲市"},
+        {"code": "430300", "name": "湘潭市"},
+        {"code": "430400", "name": "衡阳市"},
+        {"code": "430500", "name": "邵阳市"},
+        {"code": "430600", "name": "岳阳市"},
+        {"code": "430700", "name": "常德市"},
+        {"code": "430800", "name": "张家界市"},
+        {"code": "430900", "name": "益阳市"},
+        {"code": "431000", "name": "郴州市"},
+        {"code": "431100", "name": "永州市"},
+        {"code": "431200", "name": "怀化市"},
+        {"code": "431300", "name": "娄底市"},
+        {"code": "433100", "name": "湘西土家族苗族自治州"}
+      ]
+    },
+    {
+      "code": "440000",
+      "name": "广东省",
+      "cities": [
+        {"code": "440100", "name": "广州市"},
+        {"code": "440200", "name": "韶关市"},
+        {"code": "440300", "name": "深圳市"},
+        {"code": "440400", "name": "珠海市"},
+        {"code": "440500", "name": "汕头市"},
+        {"code": "440600", "name": "佛山市"},
+        {"code": "440700", "name": "江门市"},
+        {"code": "440800", "name": "湛江市"},
+        {"code": "440900", "name": "茂名市"},
+        {"code": "441200", "name": "肇庆市"},
+        {"code": "441300", "name": "惠州市"},
+        {"code": "441400", "name": "梅州市"},
+        {"code": "441500", "name": "汕尾市"},
+        {"code": "441600", "name": "河源市"},
+        {"code": "441700", "name": "阳江市"},
+        {"code": "441800", "name": "清远市"},
+        {"code": "441900", "name": "东莞市"},
+        {"code": "442000", "name": "中山市"},
+        {"code": "445100", "name": "潮州市"},
+        {"code": "445200", "name": "揭阳市"},
+        {"code": "445300", "name": "云浮市"}
+      ]
+    },
+    {
+      "code": "450000",
+      "name": "广西壮族自治区",
+      "cities": [
+        {"code": "450100", "name": "南宁市"},
+        {"code": "450200", "name": "柳州市"},
+        {"code": "450300", "name": "桂林市"},
+        {"code": "450400", "name": "梧州市"},
+        {"code": "450500", "name": "北海市"},
+        {"code": "450600", "name": "防城港市"},
+        {"code": "450700", "name": "钦州市"},
+        {"code": "450800", "name": "贵港市"},
+        {"code": "450900", "name": "玉林市"},
+        {"code": "451000", "name": "百色市"},
+        {"code": "451100", "name": "贺州市"},
+        {"code": "451200", "name": "河池市"},
+        {"code": "451300", "name": "来宾市"},
+        {"code": "451400", "name": "崇左市"}
+      ]
+    },
+    {
+      "code": "460000",
+      "name": "海南省",
+      "cities": [
+        {"code": "460100", "name": "海口市"},
+        {"code": "460200", "name": "三亚市"},
+        {"code": "460300", "name": "三沙市"},
+        {"code": "460400", "name": "儋州市"}
+      ]
+    },
+    {
+      "code": "500000",
+      "name": "重庆市",
+      "cities": [
+        {"code": "500100", "name": "重庆市"}
+      ]
+    },
+    {
+      "code": "510000",
+      "name": "四川省",
+      "cities": [
+        {"code": "510100", "name": "成都市"},
+        {"code": "510300", "name": "自贡市"},
+        {"code": "510400", "name": "攀枝花市"},
+        {"code": "510500", "name": "泸州市"},
+        {"code": "510600", "name": "德阳市"},
+        {"code": "510700", "name": "绵阳市"},
+        {"code": "510800", "name": "广元市"},
+        {"code": "510900", "name": "遂宁市"},
+        {"code": "511000", "name": "内江市"},
+        {"code": "511100", "name": "乐山市"},
+        {"code": "511300", "name": "南充市"},
+        {"code": "511400", "name": "眉山市"},
+        {"code": "511500", "name": "宜宾市"},
+        {"code": "511600", "name": "广安市"},
+        {"code": "511700", "name": "达州市"},
+        {"code": "511800", "name": "雅安市"},
+        {"code": "511900", "name": "巴中市"},
+        {"code": "512000", "name": "资阳市"},
+        {"code": "513200", "name": "阿坝藏族羌族自治州"},
+        {"code": "513300", "name": "甘孜藏族自治州"},
+        {"code": "513400", "name": "凉山彝族自治州"}
+      ]
+    },
+    {
+      "code": "520000",
+      "name": "贵州省",
+      "cities": [
+        {"code": "520100", "name": "贵阳市"},
+        {"code": "520200", "name": "六盘水市"},
+        {"code": "520300", "name": "遵义市"},
+        {"code": "520400", "name": "安顺市"},
+        {"code": "520500", "name": "毕节市"},
+        {"code": "520600", "name": "铜仁市"},
+        {"code": "522300", "name": "黔西南布依族苗族自治州"},
+        {"code": "522600", "name": "黔东南苗族侗族自治州"},
+        {"code": "522700", "name": "黔南布依族苗族自治州"}
+      ]
+    },
+    {
+      "code": "530000",
+      "name": "云南省",
+      "cities": [
+        {"code": "530100", "name": "昆明市"},
+        {"code": "530300", "name": "曲靖市"},
+        {"code": "530400", "name": "玉溪市"},
+        {"code": "530500", "name": "保山市"},
+        {"code": "530600", "name": "昭通市"},
+        {"code": "530700", "name": "丽江市"},
+        {"code": "530800", "name": "普洱市"},
+        {"code": "530900", "name": "临沧市"},
+        {"code": "532300", "name": "楚雄彝族自治州"},
+        {"code": "532500", "name": "红河哈尼族彝族自治州"},
+        {"code": "532600", "name": "文山壮族苗族自治州"},
+        {"code": "532800", "name": "西双版纳傣族自治州"},
+        {"code": "532900", "name": "大理白族自治州"},
+        {"code": "533100", "name": "德宏傣族景颇族自治州"},
+        {"code": "533300", "name": "怒江傈僳族自治州"},
+        {"code": "533400", "name": "迪庆藏族自治州"}
+      ]
+    },
+    {
+      "code": "540000",
+      "name": "西藏自治区",
+      "cities": [
+        {"code": "540100", "name": "拉萨市"},
+        {"code": "540200", "name": "日喀则市"},
+        {"code": "540300", "name": "昌都市"},
+        {"code": "540400", "name": "林芝市"},
+        {"code": "540500", "name": "山南市"},
+        {"code": "540600", "name": "那曲市"},
+        {"code": "542500", "name": "阿里地区"}
+      ]
+    },
+    {
+      "code": "610000",
+      "name": "陕西省",
+      "cities": [
+        {"code": "610100", "name": "西安市"},
+        {"code": "610200", "name": "铜川市"},
+        {"code": "610300", "name": "宝鸡市"},
+        {"code": "610400", "name": "咸阳市"},
+        {"code": "610500", "name": "渭南市"},
+        {"code": "610600", "name": "延安市"},
+        {"code": "610700", "name": "汉中市"},
+        {"code": "610800", "name": "榆林市"},
+        {"code": "610900", "name": "安康市"},
+        {"code": "611000", "name": "商洛市"}
+      ]
+    },
+    {
+      "code": "620000",
+      "name": "甘肃省",
+      "cities": [
+        {"code": "620100", "name": "兰州市"},
+        {"code": "620200", "name": "嘉峪关市"},
+        {"code": "620300", "name": "金昌市"},
+        {"code": "620400", "name": "白银市"},
+        {"code": "620500", "name": "天水市"},
+        {"code": "620600", "name": "武威市"},
+        {"code": "620700", "name": "张掖市"},
+        {"code": "620800", "name": "平凉市"},
+        {"code": "620900", "name": "酒泉市"},
+        {"code": "621000", "name": "庆阳市"},
+        {"code": "621100", "name": "定西市"},
+        {"code": "621200", "name": "陇南市"},
+        {"code": "622900", "name": "临夏回族自治州"},
+        {"code": "623000", "name": "甘南藏族自治州"}
+      ]
+    },
+    {
+      "code": "630000",
+      "name": "青海省",
+      "cities": [
+        {"code": "630100", "name": "西宁市"},
+        {"code": "630200", "name": "海东市"},
+        {"code": "632200", "name": "海北藏族自治州"},
+        {"code": "632300", "name": "黄南藏族自治州"},
+        {"code": "632500", "name": "海南藏族自治州"},
+        {"code": "632600", "name": "果洛藏族自治州"},
+        {"code": "632700", "name": "玉树藏族自治州"},
+        {"code": "632800", "name": "海西蒙古族藏族自治州"}
+      ]
+    },
+    {
+      "code": "640000",
+      "name": "宁夏回族自治区",
+      "cities": [
+        {"code": "640100", "name": "银川市"},
+        {"code": "640200", "name": "石嘴山市"},
+        {"code": "640300", "name": "吴忠市"},
+        {"code": "640400", "name": "固原市"},
+        {"code": "640500", "name": "中卫市"}
+      ]
+    },
+    {
+      "code": "650000",
+      "name": "新疆维吾尔自治区",
+      "cities": [
+        {"code": "650100", "name": "乌鲁木齐市"},
+        {"code": "650200", "name": "克拉玛依市"},
+        {"code": "650400", "name": "吐鲁番市"},
+        {"code": "650500", "name": "哈密市"},
+        {"code": "652300", "name": "昌吉回族自治州"},
+        {"code": "652700", "name": "博尔塔拉蒙古自治州"},
+        {"code": "652800", "name": "巴音郭楞蒙古自治州"},
+        {"code": "652900", "name": "阿克苏地区"},
+        {"code": "653000", "name": "克孜勒苏柯尔克孜自治州"},
+        {"code": "653100", "name": "喀什地区"},
+        {"code": "653200", "name": "和田地区"},
+        {"code": "654000", "name": "伊犁哈萨克自治州"},
+        {"code": "654200", "name": "塔城地区"},
+        {"code": "654300", "name": "阿勒泰地区"}
+      ]
+    },
+    {
+      "code": "710000",
+      "name": "台湾省",
+      "cities": [
+        {"code": "710100", "name": "台北市"},
+        {"code": "710200", "name": "高雄市"},
+        {"code": "710300", "name": "基隆市"},
+        {"code": "710400", "name": "台中市"},
+        {"code": "710500", "name": "台南市"},
+        {"code": "710600", "name": "新竹市"},
+        {"code": "710700", "name": "嘉义市"},
+        {"code": "710800", "name": "新北市"},
+        {"code": "710900", "name": "桃园市"}
+      ]
+    },
+    {
+      "code": "810000",
+      "name": "香港特别行政区",
+      "cities": [
+        {"code": "810100", "name": "香港"}
+      ]
+    },
+    {
+      "code": "820000",
+      "name": "澳门特别行政区",
+      "cities": [
+        {"code": "820100", "name": "澳门"}
+      ]
+    }
+  ],
+  "intl": [
+    {
+      "code": "JP",
+      "name": "日本",
+      "cities": [
+        {"code": "TYO", "name": "东京"},
+        {"code": "OSA", "name": "大阪"},
+        {"code": "KYO", "name": "京都"},
+        {"code": "NGO", "name": "名古屋"},
+        {"code": "FUK", "name": "福冈"},
+        {"code": "SPK", "name": "札幌"}
+      ]
+    },
+    {
+      "code": "KR",
+      "name": "韩国",
+      "cities": [
+        {"code": "SEL", "name": "首尔"},
+        {"code": "PUS", "name": "釜山"},
+        {"code": "ICN", "name": "仁川"},
+        {"code": "DGU", "name": "大邱"},
+        {"code": "KWJ", "name": "光州"}
+      ]
+    },
+    {
+      "code": "KP",
+      "name": "朝鲜",
+      "cities": [
+        {"code": "FNJ", "name": "平壤"}
+      ]
+    },
+    {
+      "code": "MN",
+      "name": "蒙古",
+      "cities": [
+        {"code": "ULB", "name": "乌兰巴托"}
+      ]
+    },
+    {
+      "code": "SG",
+      "name": "新加坡",
+      "cities": [
+        {"code": "SIN", "name": "新加坡"}
+      ]
+    },
+    {
+      "code": "MY",
+      "name": "马来西亚",
+      "cities": [
+        {"code": "KUL", "name": "吉隆坡"},
+        {"code": "PEN", "name": "槟城"},
+        {"code": "JHB", "name": "新山"},
+        {"code": "BKI", "name": "亚庇"}
+      ]
+    },
+    {
+      "code": "TH",
+      "name": "泰国",
+      "cities": [
+        {"code": "BKK", "name": "曼谷"},
+        {"code": "CNX", "name": "清迈"},
+        {"code": "HKT", "name": "普吉"},
+        {"code": "PAT", "name": "芭堤雅"}
+      ]
+    },
+    {
+      "code": "VN",
+      "name": "越南",
+      "cities": [
+        {"code": "HAN", "name": "河内"},
+        {"code": "SGN", "name": "胡志明市"},
+        {"code": "DAD", "name": "岘港"},
+        {"code": "HPH", "name": "海防"}
+      ]
+    },
+    {
+      "code": "PH",
+      "name": "菲律宾",
+      "cities": [
+        {"code": "MNL", "name": "马尼拉"},
+        {"code": "CEB", "name": "宿务"},
+        {"code": "DVO", "name": "达沃"}
+      ]
+    },
+    {
+      "code": "ID",
+      "name": "印度尼西亚",
+      "cities": [
+        {"code": "JKT", "name": "雅加达"},
+        {"code": "SUB", "name": "泗水"},
+        {"code": "DPS", "name": "登巴萨"},
+        {"code": "MES", "name": "棉兰"}
+      ]
+    },
+    {
+      "code": "BN",
+      "name": "文莱",
+      "cities": [
+        {"code": "BWN", "name": "斯里巴加湾市"}
+      ]
+    },
+    {
+      "code": "KH",
+      "name": "柬埔寨",
+      "cities": [
+        {"code": "PNH", "name": "金边"},
+        {"code": "REP", "name": "暹粒"}
+      ]
+    },
+    {
+      "code": "LA",
+      "name": "老挝",
+      "cities": [
+        {"code": "VTE", "name": "万象"},
+        {"code": "LPQ", "name": "琅勃拉邦"}
+      ]
+    },
+    {
+      "code": "MM",
+      "name": "缅甸",
+      "cities": [
+        {"code": "RGN", "name": "仰光"},
+        {"code": "MDL", "name": "曼德勒"},
+        {"code": "NPT", "name": "内比都"}
+      ]
+    },
+    {
+      "code": "IN",
+      "name": "印度",
+      "cities": [
+        {"code": "DEL", "name": "新德里"},
+        {"code": "BOM", "name": "孟买"},
+        {"code": "BLR", "name": "班加罗尔"},
+        {"code": "MAA", "name": "金奈"},
+        {"code": "CCU", "name": "加尔各答"}
+      ]
+    },
+    {
+      "code": "PK",
+      "name": "巴基斯坦",
+      "cities": [
+        {"code": "ISB", "name": "伊斯兰堡"},
+        {"code": "KHI", "name": "卡拉奇"},
+        {"code": "LHE", "name": "拉合尔"}
+      ]
+    },
+    {
+      "code": "BD",
+      "name": "孟加拉国",
+      "cities": [
+        {"code": "DAC", "name": "达卡"},
+        {"code": "CGP", "name": "吉大港"}
+      ]
+    },
+    {
+      "code": "LK",
+      "name": "斯里兰卡",
+      "cities": [
+        {"code": "CMB", "name": "科伦坡"},
+        {"code": "KNY", "name": "康提"}
+      ]
+    },
+    {
+      "code": "NP",
+      "name": "尼泊尔",
+      "cities": [
+        {"code": "KTM", "name": "加德满都"}
+      ]
+    },
+    {
+      "code": "MV",
+      "name": "马尔代夫",
+      "cities": [
+        {"code": "MLE", "name": "马累"}
+      ]
+    },
+    {
+      "code": "KZ",
+      "name": "哈萨克斯坦",
+      "cities": [
+        {"code": "ALA", "name": "阿拉木图"},
+        {"code": "NQZ", "name": "阿斯塔纳"}
+      ]
+    },
+    {
+      "code": "UZ",
+      "name": "乌兹别克斯坦",
+      "cities": [
+        {"code": "TAS", "name": "塔什干"},
+        {"code": "SAM", "name": "撒马尔罕"}
+      ]
+    },
+    {
+      "code": "KG",
+      "name": "吉尔吉斯斯坦",
+      "cities": [
+        {"code": "FRU", "name": "比什凯克"}
+      ]
+    },
+    {
+      "code": "TJ",
+      "name": "塔吉克斯坦",
+      "cities": [
+        {"code": "DYU", "name": "杜尚别"}
+      ]
+    },
+    {
+      "code": "TM",
+      "name": "土库曼斯坦",
+      "cities": [
+        {"code": "ASB", "name": "阿什哈巴德"}
+      ]
+    },
+    {
+      "code": "GE",
+      "name": "格鲁吉亚",
+      "cities": [
+        {"code": "TBS", "name": "第比利斯"}
+      ]
+    },
+    {
+      "code": "AM",
+      "name": "亚美尼亚",
+      "cities": [
+        {"code": "EVN", "name": "埃里温"}
+      ]
+    },
+    {
+      "code": "AZ",
+      "name": "阿塞拜疆",
+      "cities": [
+        {"code": "BAK", "name": "巴库"}
+      ]
+    },
+    {
+      "code": "AF",
+      "name": "阿富汗",
+      "cities": [
+        {"code": "KBL", "name": "喀布尔"}
+      ]
+    },
+    {
+      "code": "IQ",
+      "name": "伊拉克",
+      "cities": [
+        {"code": "BGW", "name": "巴格达"},
+        {"code": "ERB", "name": "埃尔比勒"}
+      ]
+    },
+    {
+      "code": "IR",
+      "name": "伊朗",
+      "cities": [
+        {"code": "THR", "name": "德黑兰"},
+        {"code": "ISF", "name": "伊斯法罕"},
+        {"code": "MHD", "name": "马什哈德"}
+      ]
+    },
+    {
+      "code": "SA",
+      "name": "沙特阿拉伯",
+      "cities": [
+        {"code": "RUH", "name": "利雅得"},
+        {"code": "JED", "name": "吉达"},
+        {"code": "DMM", "name": "达曼"}
+      ]
+    },
+    {
+      "code": "AE",
+      "name": "阿联酋",
+      "cities": [
+        {"code": "DXB", "name": "迪拜"},
+        {"code": "AUH", "name": "阿布扎比"},
+        {"code": "SHJ", "name": "沙迦"}
+      ]
+    },
+    {
+      "code": "QA",
+      "name": "卡塔尔",
+      "cities": [
+        {"code": "DOH", "name": "多哈"}
+      ]
+    },
+    {
+      "code": "KW",
+      "name": "科威特",
+      "cities": [
+        {"code": "KWI", "name": "科威特城"}
+      ]
+    },
+    {
+      "code": "BH",
+      "name": "巴林",
+      "cities": [
+        {"code": "BAH", "name": "麦纳麦"}
+      ]
+    },
+    {
+      "code": "OM",
+      "name": "阿曼",
+      "cities": [
+        {"code": "MCT", "name": "马斯喀特"}
+      ]
+    },
+    {
+      "code": "YE",
+      "name": "也门",
+      "cities": [
+        {"code": "SAH", "name": "萨那"},
+        {"code": "ADE", "name": "亚丁"}
+      ]
+    },
+    {
+      "code": "JO",
+      "name": "约旦",
+      "cities": [
+        {"code": "AMM", "name": "安曼"}
+      ]
+    },
+    {
+      "code": "LB",
+      "name": "黎巴嫩",
+      "cities": [
+        {"code": "BEY", "name": "贝鲁特"}
+      ]
+    },
+    {
+      "code": "SY",
+      "name": "叙利亚",
+      "cities": [
+        {"code": "DAM", "name": "大马士革"}
+      ]
+    },
+    {
+      "code": "IL",
+      "name": "以色列",
+      "cities": [
+        {"code": "TLV", "name": "特拉维夫"},
+        {"code": "JRS", "name": "耶路撒冷"},
+        {"code": "HFA", "name": "海法"}
+      ]
+    },
+    {
+      "code": "TR",
+      "name": "土耳其",
+      "cities": [
+        {"code": "IST", "name": "伊斯坦布尔"},
+        {"code": "ANK", "name": "安卡拉"},
+        {"code": "IZM", "name": "伊兹密尔"},
+        {"code": "AYT", "name": "安塔利亚"}
+      ]
+    },
+    {
+      "code": "CY",
+      "name": "塞浦路斯",
+      "cities": [
+        {"code": "NIC", "name": "尼科西亚"}
+      ]
+    },
+    {
+      "code": "GB",
+      "name": "英国",
+      "cities": [
+        {"code": "LON", "name": "伦敦"},
+        {"code": "MAN", "name": "曼彻斯特"},
+        {"code": "EDI", "name": "爱丁堡"},
+        {"code": "BHX", "name": "伯明翰"}
+      ]
+    },
+    {
+      "code": "FR",
+      "name": "法国",
+      "cities": [
+        {"code": "PAR", "name": "巴黎"},
+        {"code": "MRS", "name": "马赛"},
+        {"code": "LYS", "name": "里昂"},
+        {"code": "NCE", "name": "尼斯"}
+      ]
+    },
+    {
+      "code": "DE",
+      "name": "德国",
+      "cities": [
+        {"code": "BER", "name": "柏林"},
+        {"code": "MUC", "name": "慕尼黑"},
+        {"code": "FRA", "name": "法兰克福"},
+        {"code": "HAM", "name": "汉堡"},
+        {"code": "CGN", "name": "科隆"}
+      ]
+    },
+    {
+      "code": "IT",
+      "name": "意大利",
+      "cities": [
+        {"code": "ROM", "name": "罗马"},
+        {"code": "MIL", "name": "米兰"},
+        {"code": "VCE", "name": "威尼斯"},
+        {"code": "FLR", "name": "佛罗伦萨"},
+        {"code": "NAP", "name": "那不勒斯"}
+      ]
+    },
+    {
+      "code": "ES",
+      "name": "西班牙",
+      "cities": [
+        {"code": "MAD", "name": "马德里"},
+        {"code": "BCN", "name": "巴塞罗那"},
+        {"code": "VLC", "name": "瓦伦西亚"},
+        {"code": "SVQ", "name": "塞维利亚"}
+      ]
+    },
+    {
+      "code": "PT",
+      "name": "葡萄牙",
+      "cities": [
+        {"code": "LIS", "name": "里斯本"},
+        {"code": "OPO", "name": "波尔图"}
+      ]
+    },
+    {
+      "code": "NL",
+      "name": "荷兰",
+      "cities": [
+        {"code": "AMS", "name": "阿姆斯特丹"},
+        {"code": "RTM", "name": "鹿特丹"},
+        {"code": "HAG", "name": "海牙"}
+      ]
+    },
+    {
+      "code": "BE",
+      "name": "比利时",
+      "cities": [
+        {"code": "BRU", "name": "布鲁塞尔"},
+        {"code": "ANR", "name": "安特卫普"}
+      ]
+    },
+    {
+      "code": "CH",
+      "name": "瑞士",
+      "cities": [
+        {"code": "ZRH", "name": "苏黎世"},
+        {"code": "GVA", "name": "日内瓦"},
+        {"code": "BRN", "name": "伯尔尼"}
+      ]
+    },
+    {
+      "code": "AT",
+      "name": "奥地利",
+      "cities": [
+        {"code": "VIE", "name": "维也纳"},
+        {"code": "SZG", "name": "萨尔茨堡"}
+      ]
+    },
+    {
+      "code": "SE",
+      "name": "瑞典",
+      "cities": [
+        {"code": "STO", "name": "斯德哥尔摩"},
+        {"code": "GOT", "name": "哥德堡"}
+      ]
+    },
+    {
+      "code": "NO",
+      "name": "挪威",
+      "cities": [
+        {"code": "OSL", "name": "奥斯陆"},
+        {"code": "BGO", "name": "卑尔根"}
+      ]
+    },
+    {
+      "code": "DK",
+      "name": "丹麦",
+      "cities": [
+        {"code": "CPH", "name": "哥本哈根"},
+        {"code": "AAR", "name": "奥胡斯"}
+      ]
+    },
+    {
+      "code": "FI",
+      "name": "芬兰",
+      "cities": [
+        {"code": "HEL", "name": "赫尔辛基"},
+        {"code": "TMP", "name": "坦佩雷"}
+      ]
+    },
+    {
+      "code": "IS",
+      "name": "冰岛",
+      "cities": [
+        {"code": "REK", "name": "雷克雅未克"}
+      ]
+    },
+    {
+      "code": "IE",
+      "name": "爱尔兰",
+      "cities": [
+        {"code": "DUB", "name": "都柏林"},
+        {"code": "ORK", "name": "科克"}
+      ]
+    },
+    {
+      "code": "PL",
+      "name": "波兰",
+      "cities": [
+        {"code": "WAW", "name": "华沙"},
+        {"code": "KRK", "name": "克拉科夫"}
+      ]
+    },
+    {
+      "code": "CZ",
+      "name": "捷克",
+      "cities": [
+        {"code": "PRG", "name": "布拉格"},
+        {"code": "BRQ", "name": "布尔诺"}
+      ]
+    },
+    {
+      "code": "SK",
+      "name": "斯洛伐克",
+      "cities": [
+        {"code": "BTS", "name": "布拉迪斯拉发"}
+      ]
+    },
+    {
+      "code": "HU",
+      "name": "匈牙利",
+      "cities": [
+        {"code": "BUD", "name": "布达佩斯"},
+        {"code": "DEB", "name": "德布勒森"}
+      ]
+    },
+    {
+      "code": "RO",
+      "name": "罗马尼亚",
+      "cities": [
+        {"code": "BUH", "name": "布加勒斯特"},
+        {"code": "CLJ", "name": "克卢日-纳波卡"}
+      ]
+    },
+    {
+      "code": "BG",
+      "name": "保加利亚",
+      "cities": [
+        {"code": "SOF", "name": "索非亚"},
+        {"code": "VAR", "name": "瓦尔纳"}
+      ]
+    },
+    {
+      "code": "GR",
+      "name": "希腊",
+      "cities": [
+        {"code": "ATH", "name": "雅典"},
+        {"code": "SKG", "name": "塞萨洛尼基"}
+      ]
+    },
+    {
+      "code": "HR",
+      "name": "克罗地亚",
+      "cities": [
+        {"code": "ZAG", "name": "萨格勒布"},
+        {"code": "DBV", "name": "杜布罗夫尼克"}
+      ]
+    },
+    {
+      "code": "RS",
+      "name": "塞尔维亚",
+      "cities": [
+        {"code": "BEG", "name": "贝尔格莱德"},
+        {"code": "NSI", "name": "诺维萨德"}
+      ]
+    },
+    {
+      "code": "SI",
+      "name": "斯洛文尼亚",
+      "cities": [
+        {"code": "LJU", "name": "卢布尔雅那"}
+      ]
+    },
+    {
+      "code": "UA",
+      "name": "乌克兰",
+      "cities": [
+        {"code": "KBP", "name": "基辅"},
+        {"code": "ODS", "name": "敖德萨"}
+      ]
+    },
+    {
+      "code": "BY",
+      "name": "白俄罗斯",
+      "cities": [
+        {"code": "MSQ", "name": "明斯克"}
+      ]
+    },
+    {
+      "code": "RU",
+      "name": "俄罗斯",
+      "cities": [
+        {"code": "MOW", "name": "莫斯科"},
+        {"code": "LED", "name": "圣彼得堡"},
+        {"code": "KZN", "name": "喀山"},
+        {"code": "NVS", "name": "新西伯利亚"},
+        {"code": "VVO", "name": "符拉迪沃斯托克"}
+      ]
+    },
+    {
+      "code": "LT",
+      "name": "立陶宛",
+      "cities": [
+        {"code": "VNO", "name": "维尔纽斯"}
+      ]
+    },
+    {
+      "code": "LV",
+      "name": "拉脱维亚",
+      "cities": [
+        {"code": "RIX", "name": "里加"}
+      ]
+    },
+    {
+      "code": "EE",
+      "name": "爱沙尼亚",
+      "cities": [
+        {"code": "TLL", "name": "塔林"}
+      ]
+    },
+    {
+      "code": "MT",
+      "name": "马耳他",
+      "cities": [
+        {"code": "MLA", "name": "瓦莱塔"}
+      ]
+    },
+    {
+      "code": "LU",
+      "name": "卢森堡",
+      "cities": [
+        {"code": "LUX", "name": "卢森堡市"}
+      ]
+    },
+    {
+      "code": "MC",
+      "name": "摩纳哥",
+      "cities": [
+        {"code": "MCM", "name": "摩纳哥"}
+      ]
+    },
+    {
+      "code": "MD",
+      "name": "摩尔多瓦",
+      "cities": [
+        {"code": "KIV", "name": "基希讷乌"}
+      ]
+    },
+    {
+      "code": "AL",
+      "name": "阿尔巴尼亚",
+      "cities": [
+        {"code": "TIA", "name": "地拉那"}
+      ]
+    },
+    {
+      "code": "BA",
+      "name": "波黑",
+      "cities": [
+        {"code": "SJJ", "name": "萨拉热窝"}
+      ]
+    },
+    {
+      "code": "US",
+      "name": "美国",
+      "cities": [
+        {"code": "NYC", "name": "纽约"},
+        {"code": "LAX", "name": "洛杉矶"},
+        {"code": "CHI", "name": "芝加哥"},
+        {"code": "SFO", "name": "旧金山"},
+        {"code": "WAS", "name": "华盛顿"},
+        {"code": "SEA", "name": "西雅图"}
+      ]
+    },
+    {
+      "code": "CA",
+      "name": "加拿大",
+      "cities": [
+        {"code": "TOR", "name": "多伦多"},
+        {"code": "VAN", "name": "温哥华"},
+        {"code": "MTL", "name": "蒙特利尔"},
+        {"code": "OTT", "name": "渥太华"},
+        {"code": "CGY", "name": "卡尔加里"}
+      ]
+    },
+    {
+      "code": "MX",
+      "name": "墨西哥",
+      "cities": [
+        {"code": "MEX", "name": "墨西哥城"},
+        {"code": "GDL", "name": "瓜达拉哈拉"},
+        {"code": "CUN", "name": "坎昆"}
+      ]
+    },
+    {
+      "code": "CU",
+      "name": "古巴",
+      "cities": [
+        {"code": "HAV", "name": "哈瓦那"}
+      ]
+    },
+    {
+      "code": "JM",
+      "name": "牙买加",
+      "cities": [
+        {"code": "KIN", "name": "金斯敦"}
+      ]
+    },
+    {
+      "code": "DO",
+      "name": "多米尼加",
+      "cities": [
+        {"code": "SDQ", "name": "圣多明各"}
+      ]
+    },
+    {
+      "code": "PA",
+      "name": "巴拿马",
+      "cities": [
+        {"code": "PTY", "name": "巴拿马城"}
+      ]
+    },
+    {
+      "code": "CR",
+      "name": "哥斯达黎加",
+      "cities": [
+        {"code": "SJO", "name": "圣何塞"}
+      ]
+    },
+    {
+      "code": "GT",
+      "name": "危地马拉",
+      "cities": [
+        {"code": "GUA", "name": "危地马拉城"}
+      ]
+    },
+    {
+      "code": "SV",
+      "name": "萨尔瓦多",
+      "cities": [
+        {"code": "SAL", "name": "圣萨尔瓦多"}
+      ]
+    },
+    {
+      "code": "HN",
+      "name": "洪都拉斯",
+      "cities": [
+        {"code": "TGU", "name": "特古西加尔巴"}
+      ]
+    },
+    {
+      "code": "BR",
+      "name": "巴西",
+      "cities": [
+        {"code": "SAO", "name": "圣保罗"},
+        {"code": "RIO", "name": "里约热内卢"},
+        {"code": "BSB", "name": "巴西利亚"},
+        {"code": "SSA", "name": "萨尔瓦多"}
+      ]
+    },
+    {
+      "code": "AR",
+      "name": "阿根廷",
+      "cities": [
+        {"code": "BUE", "name": "布宜诺斯艾利斯"},
+        {"code": "COR", "name": "科尔多瓦"}
+      ]
+    },
+    {
+      "code": "CL",
+      "name": "智利",
+      "cities": [
+        {"code": "SCL", "name": "圣地亚哥"},
+        {"code": "VAP", "name": "瓦尔帕莱索"}
+      ]
+    },
+    {
+      "code": "PE",
+      "name": "秘鲁",
+      "cities": [
+        {"code": "LIM", "name": "利马"},
+        {"code": "CUZ", "name": "库斯科"}
+      ]
+    },
+    {
+      "code": "CO",
+      "name": "哥伦比亚",
+      "cities": [
+        {"code": "BOG", "name": "波哥大"},
+        {"code": "MDE", "name": "麦德林"}
+      ]
+    },
+    {
+      "code": "VE",
+      "name": "委内瑞拉",
+      "cities": [
+        {"code": "CCS", "name": "加拉加斯"}
+      ]
+    },
+    {
+      "code": "EC",
+      "name": "厄瓜多尔",
+      "cities": [
+        {"code": "UIO", "name": "基多"},
+        {"code": "GYE", "name": "瓜亚基尔"}
+      ]
+    },
+    {
+      "code": "UY",
+      "name": "乌拉圭",
+      "cities": [
+        {"code": "MVD", "name": "蒙得维的亚"}
+      ]
+    },
+    {
+      "code": "PY",
+      "name": "巴拉圭",
+      "cities": [
+        {"code": "ASU", "name": "亚松森"}
+      ]
+    },
+    {
+      "code": "BO",
+      "name": "玻利维亚",
+      "cities": [
+        {"code": "LPB", "name": "拉巴斯"},
+        {"code": "SRE", "name": "苏克雷"}
+      ]
+    },
+    {
+      "code": "AU",
+      "name": "澳大利亚",
+      "cities": [
+        {"code": "SYD", "name": "悉尼"},
+        {"code": "MEL", "name": "墨尔本"},
+        {"code": "BNE", "name": "布里斯班"},
+        {"code": "PER", "name": "珀斯"},
+        {"code": "ADL", "name": "阿德莱德"}
+      ]
+    },
+    {
+      "code": "NZ",
+      "name": "新西兰",
+      "cities": [
+        {"code": "AKL", "name": "奥克兰"},
+        {"code": "WLG", "name": "惠灵顿"},
+        {"code": "CHC", "name": "基督城"}
+      ]
+    },
+    {
+      "code": "FJ",
+      "name": "斐济",
+      "cities": [
+        {"code": "SUV", "name": "苏瓦"}
+      ]
+    },
+    {
+      "code": "PG",
+      "name": "巴布亚新几内亚",
+      "cities": [
+        {"code": "POM", "name": "莫尔兹比港"}
+      ]
+    },
+    {
+      "code": "WS",
+      "name": "萨摩亚",
+      "cities": [
+        {"code": "APW", "name": "阿皮亚"}
+      ]
+    },
+    {
+      "code": "EG",
+      "name": "埃及",
+      "cities": [
+        {"code": "CAI", "name": "开罗"},
+        {"code": "ALY", "name": "亚历山大"}
+      ]
+    },
+    {
+      "code": "ZA",
+      "name": "南非",
+      "cities": [
+        {"code": "JNB", "name": "约翰内斯堡"},
+        {"code": "CPT", "name": "开普敦"},
+        {"code": "DUR", "name": "德班"},
+        {"code": "PRY", "name": "比勒陀利亚"}
+      ]
+    },
+    {
+      "code": "NG",
+      "name": "尼日利亚",
+      "cities": [
+        {"code": "LOS", "name": "拉各斯"},
+        {"code": "ABV", "name": "阿布贾"}
+      ]
+    },
+    {
+      "code": "KE",
+      "name": "肯尼亚",
+      "cities": [
+        {"code": "NBO", "name": "内罗毕"},
+        {"code": "MBA", "name": "蒙巴萨"}
+      ]
+    },
+    {
+      "code": "ET",
+      "name": "埃塞俄比亚",
+      "cities": [
+        {"code": "ADD", "name": "亚的斯亚贝巴"}
+      ]
+    },
+    {
+      "code": "MA",
+      "name": "摩洛哥",
+      "cities": [
+        {"code": "CAS", "name": "卡萨布兰卡"},
+        {"code": "RAK", "name": "马拉喀什"},
+        {"code": "RBA", "name": "拉巴特"}
+      ]
+    },
+    {
+      "code": "DZ",
+      "name": "阿尔及利亚",
+      "cities": [
+        {"code": "ALG", "name": "阿尔及尔"}
+      ]
+    },
+    {
+      "code": "TN",
+      "name": "突尼斯",
+      "cities": [
+        {"code": "TUN", "name": "突尼斯市"}
+      ]
+    },
+    {
+      "code": "LY",
+      "name": "利比亚",
+      "cities": [
+        {"code": "TIP", "name": "的黎波里"}
+      ]
+    },
+    {
+      "code": "SD",
+      "name": "苏丹",
+      "cities": [
+        {"code": "KRT", "name": "喀土穆"}
+      ]
+    },
+    {
+      "code": "GH",
+      "name": "加纳",
+      "cities": [
+        {"code": "ACC", "name": "阿克拉"}
+      ]
+    },
+    {
+      "code": "TZ",
+      "name": "坦桑尼亚",
+      "cities": [
+        {"code": "DAR", "name": "达累斯萨拉姆"},
+        {"code": "ZNZ", "name": "桑给巴尔"}
+      ]
+    },
+    {
+      "code": "UG",
+      "name": "乌干达",
+      "cities": [
+        {"code": "KLA", "name": "坎帕拉"}
+      ]
+    },
+    {
+      "code": "SN",
+      "name": "塞内加尔",
+      "cities": [
+        {"code": "DKR", "name": "达喀尔"}
+      ]
+    },
+    {
+      "code": "CI",
+      "name": "科特迪瓦",
+      "cities": [
+        {"code": "ABJ", "name": "阿比让"},
+        {"code": "YAM", "name": "亚穆苏克罗"}
+      ]
+    },
+    {
+      "code": "CM",
+      "name": "喀麦隆",
+      "cities": [
+        {"code": "DLA", "name": "杜阿拉"},
+        {"code": "YAO", "name": "雅温得"}
+      ]
+    },
+    {
+      "code": "ZW",
+      "name": "津巴布韦",
+      "cities": [
+        {"code": "HRE", "name": "哈拉雷"}
+      ]
+    },
+    {
+      "code": "ZM",
+      "name": "赞比亚",
+      "cities": [
+        {"code": "LUN", "name": "卢萨卡"}
+      ]
+    },
+    {
+      "code": "MZ",
+      "name": "莫桑比克",
+      "cities": [
+        {"code": "MPM", "name": "马普托"}
+      ]
+    },
+    {
+      "code": "AO",
+      "name": "安哥拉",
+      "cities": [
+        {"code": "LAD", "name": "罗安达"}
+      ]
+    },
+    {
+      "code": "MU",
+      "name": "毛里求斯",
+      "cities": [
+        {"code": "MRU", "name": "路易港"}
+      ]
+    },
+    {
+      "code": "MG",
+      "name": "马达加斯加",
+      "cities": [
+        {"code": "TNR", "name": "塔那那利佛"}
+      ]
+    },
+    {
+      "code": "NA",
+      "name": "纳米比亚",
+      "cities": [
+        {"code": "WDH", "name": "温得和克"}
+      ]
+    },
+    {
+      "code": "BW",
+      "name": "博茨瓦纳",
+      "cities": [
+        {"code": "GBE", "name": "哈博罗内"}
+      ]
+    }
+  ]
+}
