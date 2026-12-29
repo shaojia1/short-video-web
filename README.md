@@ -161,4 +161,4 @@ node server/index.mjs
 
 扫码加入官方 QQ 交流群（群号：**1137907123**）
 
-<img src="./assets/qq-group.webp" alt="短视频系统官方交流群二维码" width="360" />
+<img src="./assets/qq-group.webp" alt="短视频系统官方交流群二维码" width="200" />
